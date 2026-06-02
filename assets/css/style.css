@@ -1,0 +1,35 @@
+/* Estilo do corpo da página */
+body{
+    font-family: Arial, Helvetica, sans-serif; 
+    /* Define a fonte do site:
+       - Primeiro tenta Arial
+       - Se não tiver, usa Helvetica
+       - Se não tiver, usa qualquer sans-serif */
+
+    background-color: black; 
+    /* Cor de fundo da página inteira */
+}
+
+/* Classe principal (container do conteúdo) */
+.main{
+    width: 80%; 
+    /* Largura de 80% da tela */
+
+    margin: 20px auto; 
+    /* Espaço externo:
+       - 20px em cima e embaixo
+       - auto nas laterais → centraliza */
+
+    padding: 5px; 
+    /* Espaço interno (dentro da caixa) */
+
+    background-color: white; 
+    /* Cor de fundo da caixa */
+}
+p{
+    text-align: justify;
+    margin: 10px;
+}
+a{
+    color: tomato;
+}
